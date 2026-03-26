@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "AmorPropio",
+    "newArchEnabled": true,
     "slug": "AmorPropio",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -24,6 +25,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-asset"
+    ]
   }
 }
